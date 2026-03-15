@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📐 Unit Converter</h1>
+        <div class="category-tabs" id="tabs"></div>
+        <div class="converter-card">
+            <div class="input-group">
+                <input type="number" id="from-value" value="1" step="any">
+                <select id="from-unit"></select>
+            </div>
+            <button id="swap-btn" class="swap-btn">⇅</button>
+            <div class="input-group">
+                <input type="number" id="to-value" readonly>
+                <select id="to-unit"></select>
+            </div>
+        </div>
+        <p id="formula" class="formula"></p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
